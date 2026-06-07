@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: ecogestion-academy
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node backend/server.js
+    envVars:
+      - key: ADMIN_PASSWORD
+        value: change-this-admin-password

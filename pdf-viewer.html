@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document protege - EcoGestion Academy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="protected-body">
+    <header class="topbar">
+      <a class="brand" href="library.html">
+        <span class="brand-mark">EG</span>
+        <span>EcoGestion Academy</span>
+      </a>
+      <nav class="nav">
+        <a href="library.html">Bibliotheque</a>
+        <a href="subscribe.html">Premium D17</a>
+        <a href="help.html">Aide</a>
+        <a href="profile.html">Profil</a>
+      </nav>
+      <div class="account-actions" id="accountActions"></div>
+    </header>
+
+    <main class="protected-viewer">
+      <div class="protected-heading">
+        <p class="eyebrow">Document protege</p>
+        <h1 id="viewerTitle">PDF</h1>
+        <p id="viewerMeta"></p>
+      </div>
+      <div class="pdf-protection-shell" id="pdfShell">
+        <div class="watermark" id="watermark"></div>
+        <iframe id="pdfFrame" title="PDF protege"></iframe>
+      </div>
+    </main>
+
+    <div class="security-overlay" id="securityOverlay">
+      <div>
+        <h2>Action bloquee</h2>
+        <p>La capture, la copie et l'impression des documents sont interdites.</p>
+      </div>
+    </div>
+    <div class="toast" id="toast"></div>
+    <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore-compat.js"></script>
+    <script src="firebase-config.js"></script>
+    <script src="pdf-viewer.js"></script>
+  </body>
+</html>

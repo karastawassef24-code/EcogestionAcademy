@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Connexion - EcoGestion Academy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">EG</span>
+        <span>EcoGestion Academy</span>
+      </a>
+      <nav class="nav">
+        <a href="index.html">Accueil</a>
+        <a href="library.html">Bibliotheque</a>
+        <a href="subscribe.html">Premium D17</a>
+        <a href="help.html">Aide</a>
+        <a href="profile.html">Profil</a>
+      </nav>
+      <div class="account-actions" id="accountActions"></div>
+    </header>
+
+    <main>
+      <section class="view auth-view active">
+        <form class="auth-card" id="loginForm">
+          <p class="eyebrow">Connexion</p>
+          <h2>Bienvenue</h2>
+          <label>
+            Email
+            <input type="email" id="loginEmail" required placeholder="eleve@email.com" />
+          </label>
+          <label>
+            Mot de passe
+            <input type="password" id="loginPassword" required placeholder="Votre mot de passe" />
+          </label>
+          <button class="btn primary full" type="submit">Se connecter</button>
+          <button class="link-button" id="showForgotPasswordButton" type="button">Mot de passe oublié ?</button>
+          <p class="form-note">Pas encore inscrit ? <a href="signup.html">Creer un compte</a></p>
+        </form>
+
+        <form class="auth-card hidden" id="forgotPasswordForm">
+          <p class="eyebrow">Mot de passe oublié</p>
+          <h2>Recevoir un code</h2>
+          <label>
+            Email du compte
+            <input type="email" id="forgotEmail" required placeholder="eleve@email.com" />
+          </label>
+          <button class="btn primary full" type="submit">Envoyer le code</button>
+          <button class="link-button" id="backToLoginButton" type="button">Retour connexion</button>
+          <p class="form-note" id="forgotPasswordStatus"></p>
+        </form>
+
+        <form class="auth-card hidden" id="resetPasswordForm">
+          <p class="eyebrow">Vérification</p>
+          <h2>Nouveau mot de passe</h2>
+          <label>
+            Email
+            <input type="email" id="resetEmail" required placeholder="eleve@email.com" />
+          </label>
+          <label>
+            Code de vérification
+            <input type="text" id="resetCode" required inputmode="numeric" maxlength="6" placeholder="123456" />
+          </label>
+          <label>
+            Nouveau mot de passe
+            <input type="password" id="resetPassword" required minlength="6" placeholder="Minimum 6 caracteres" />
+          </label>
+          <button class="btn primary full" type="submit">Changer le mot de passe</button>
+          <button class="link-button" id="backToForgotButton" type="button">Renvoyer un code</button>
+          <p class="form-note" id="resetPasswordStatus"></p>
+        </form>
+      </section>
+    </main>
+
+    <div class="toast" id="toast"></div>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore-compat.js"></script>
+    <script src="firebase-config.js"></script>
+    <script src="pages.js"></script>
+  </body>
+</html>

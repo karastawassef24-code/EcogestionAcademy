@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard Admin - EcoGestion Academy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body class="admin-body" data-admin-page>
+    <header class="admin-shell-header">
+      <div>
+        <p class="eyebrow">EcoGestion Academy</p>
+        <h1>Dashboard Admin</h1>
+      </div>
+      <div class="admin-header-actions">
+        <a class="btn secondary" href="code-recus.html">Codes recus</a>
+        <button class="btn secondary" id="enableSoundButton" type="button">Activer sonnerie</button>
+        <button class="btn secondary" id="adminLogoutButton" type="button">Deconnexion admin</button>
+      </div>
+    </header>
+
+    <main class="admin-shell">
+      <section class="admin-stats" id="adminStats"></section>
+
+      <section class="admin-management">
+        <div class="admin-panel">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">Notifications</p>
+              <h2>Demandes D17</h2>
+            </div>
+            <span class="tag" id="pendingBadge">0 en attente</span>
+          </div>
+          <div class="admin-grid" id="adminRequests"></div>
+        </div>
+
+        <dialog class="premium-dialog" id="premiumDialog">
+          <form method="dialog" id="premiumDurationForm">
+            <p class="eyebrow">Abonnement premium</p>
+            <h2>Choisir la duree</h2>
+            <p class="muted">Indique le nombre de jours a accorder a cet eleve.</p>
+            <label>
+              Nombre de jours
+              <input type="number" id="premiumDaysInput" min="1" value="330" required />
+            </label>
+            <div class="request-actions">
+              <button class="approve" type="submit">Confirmer</button>
+              <button class="reject" type="button" id="cancelPremiumDialog">Annuler</button>
+            </div>
+          </form>
+        </dialog>
+
+        <div class="admin-panel">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">Documents</p>
+              <h2>Ajouter un PDF</h2>
+            </div>
+          </div>
+          <form class="pdf-form" id="pdfForm">
+            <label>
+              Matiere
+              <select id="pdfSubject" required></select>
+            </label>
+            <label>
+              Type
+              <select id="pdfType" required>
+                <option value="resume">Resume</option>
+                <option value="exercice">Exercice corrige</option>
+                <option value="bac">Bac precedent</option>
+              </select>
+            </label>
+            <label>
+              Chapitre ou annee
+              <select id="pdfChapter" required></select>
+            </label>
+            <label>
+              Titre du document
+              <input type="text" id="pdfTitle" required placeholder="Exemple: Resume chapitre 1" />
+            </label>
+            <label>
+              Fichier PDF
+              <input type="file" id="pdfFile" accept="application/pdf" required />
+            </label>
+            <button class="btn primary full" type="submit">Ajouter le PDF</button>
+          </form>
+          <div class="pdf-list" id="pdfList"></div>
+        </div>
+
+        <div class="admin-panel">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">Eleves</p>
+              <h2>Comptes inscrits</h2>
+            </div>
+          </div>
+          <div class="student-table" id="studentTable"></div>
+        </div>
+
+        <div class="admin-panel">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">Securite</p>
+              <h2>Alertes documents</h2>
+            </div>
+          </div>
+          <div class="security-alerts" id="securityAlerts"></div>
+        </div>
+
+        <div class="admin-panel">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">Aide</p>
+              <h2>Messages des eleves</h2>
+            </div>
+            <span class="tag" id="chatBadge">0 messages</span>
+          </div>
+          <div class="admin-chat-list" id="adminChatList"></div>
+        </div>
+      </section>
+    </main>
+
+    <div class="toast" id="toast"></div>
+    <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore-compat.js"></script>
+    <script src="../firebase-config.js"></script>
+    <script src="admin-portal.js"></script>
+  </body>
+</html>

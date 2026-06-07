@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Premium D17 - EcoGestion Academy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">EG</span>
+        <span>EcoGestion Academy</span>
+      </a>
+      <nav class="nav">
+        <a href="index.html">Accueil</a>
+        <a href="library.html">Bibliotheque</a>
+        <a href="subscribe.html">Premium D17</a>
+        <a href="help.html">Aide</a>
+        <a href="profile.html">Profil</a>
+      </nav>
+      <div class="account-actions" id="accountActions"></div>
+    </header>
+
+    <main>
+      <section class="view active">
+        <div class="page-title">
+          <p class="eyebrow">Abonnement premium</p>
+          <h2>Payer par D17 puis envoyer la preuve</h2>
+          <p>
+            Envoyez le montant de l'abonnement sur le numero D17 de l'academie, puis ajoutez la capture d'ecran.
+            L'acces sera active apres verification.
+          </p>
+        </div>
+        <div class="subscribe-layout">
+          <section class="payment-box">
+            <h3>Coordonnees D17</h3>
+            <div class="payment-number" id="d17Number">+216 00 000 000</div>
+            <p class="muted">Remplace ce numero dans <code>pages.js</code> par ton vrai numero D17.</p>
+            <ul class="steps">
+              <li>1. Creer un compte ou se connecter.</li>
+              <li>2. Envoyer le paiement avec D17.</li>
+              <li>3. Joindre la capture de confirmation.</li>
+              <li>4. Attendre la validation admin.</li>
+            </ul>
+          </section>
+          <form class="proof-form" id="proofForm">
+            <h3>Envoyer la capture</h3>
+            <label>
+              Message
+              <textarea id="proofMessage" rows="5" placeholder="Exemple: J'ai envoye 20 DT avec D17 aujourd'hui."></textarea>
+            </label>
+            <label>
+              Capture d'ecran
+              <input type="file" id="proofFile" accept="image/*" required />
+            </label>
+            <button class="btn primary full" type="submit">Envoyer ma demande</button>
+            <p id="proofStatus" class="form-note"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <div class="toast" id="toast"></div>
+    <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore-compat.js"></script>
+    <script src="firebase-config.js"></script>
+    <script src="pages.js"></script>
+  </body>
+</html>

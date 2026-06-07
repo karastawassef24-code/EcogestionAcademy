@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Codes recus - EcoGestion Academy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body class="admin-body" data-admin-page>
+    <header class="admin-shell-header">
+      <div>
+        <p class="eyebrow">EcoGestion Academy</p>
+        <h1>Codes recus</h1>
+      </div>
+      <div class="admin-header-actions">
+        <a class="btn secondary" href="admin-dashboard.html">Dashboard</a>
+        <button class="btn secondary" id="enableSoundButton" type="button">Activer sonnerie</button>
+        <button class="btn secondary" id="adminLogoutButton" type="button">Deconnexion admin</button>
+      </div>
+    </header>
+
+    <main class="admin-shell">
+      <section class="admin-panel">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">Mot de passe oublie</p>
+            <h2>Codes de verification recus</h2>
+          </div>
+          <span class="tag" id="resetBadge">0 demandes</span>
+        </div>
+        <div class="password-reset-list" id="passwordResetList"></div>
+      </section>
+    </main>
+
+    <div class="toast" id="toast"></div>
+    <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore-compat.js"></script>
+    <script src="../firebase-config.js"></script>
+    <script src="admin-portal.js"></script>
+  </body>
+</html>

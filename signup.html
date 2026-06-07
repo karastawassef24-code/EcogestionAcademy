@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Inscription - EcoGestion Academy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">EG</span>
+        <span>EcoGestion Academy</span>
+      </a>
+      <nav class="nav">
+        <a href="index.html">Accueil</a>
+        <a href="library.html">Bibliotheque</a>
+        <a href="subscribe.html">Premium D17</a>
+        <a href="help.html">Aide</a>
+        <a href="profile.html">Profil</a>
+      </nav>
+      <div class="account-actions" id="accountActions"></div>
+    </header>
+
+    <main>
+      <section class="view auth-view active">
+        <form class="auth-card" id="signupForm">
+          <p class="eyebrow">Inscription gratuite</p>
+          <h2>Ouvrir un compte</h2>
+          <label>
+            Nom complet
+            <input type="text" id="signupName" required placeholder="Votre nom" />
+          </label>
+          <label>
+            Email
+            <input type="email" id="signupEmail" required placeholder="eleve@email.com" />
+          </label>
+          <label>
+            Photo de profil
+            <input type="file" id="signupPhoto" accept="image/*" />
+          </label>
+          <label>
+            Region
+            <select id="signupRegion" required>
+              <option value="">Choisir une region</option>
+              <option>Ariana</option>
+              <option>Beja</option>
+              <option>Ben Arous</option>
+              <option>Bizerte</option>
+              <option>Gabes</option>
+              <option>Gafsa</option>
+              <option>Jendouba</option>
+              <option>Kairouan</option>
+              <option>Kasserine</option>
+              <option>Kebili</option>
+              <option>Le Kef</option>
+              <option>Mahdia</option>
+              <option>La Manouba</option>
+              <option>Medenine</option>
+              <option>Monastir</option>
+              <option>Nabeul</option>
+              <option>Sfax</option>
+              <option>Sidi Bouzid</option>
+              <option>Siliana</option>
+              <option>Sousse</option>
+              <option>Tataouine</option>
+              <option>Tozeur</option>
+              <option>Tunis</option>
+              <option>Zaghouan</option>
+            </select>
+          </label>
+          <label>
+            Genre
+            <select id="signupGender" required>
+              <option value="">Choisir</option>
+              <option value="Homme">Homme</option>
+              <option value="Femme">Femme</option>
+            </select>
+          </label>
+          <label>
+            Mot de passe
+            <input type="password" id="signupPassword" required minlength="6" placeholder="Minimum 6 caracteres" />
+          </label>
+          <button class="btn primary full" type="submit">Creer mon compte</button>
+          <p class="form-note">Deja inscrit ? <a href="login.html">Se connecter</a></p>
+        </form>
+      </section>
+    </main>
+
+    <div class="toast" id="toast"></div>
+    <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore-compat.js"></script>
+    <script src="firebase-config.js"></script>
+    <script src="pages.js"></script>
+  </body>
+</html>

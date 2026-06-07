@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EcoGestion Academy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#home" data-route="home">
+        <span class="brand-mark">EG</span>
+        <span>EcoGestion Academy</span>
+      </a>
+      <nav class="nav">
+        <a href="index.html">Accueil</a>
+        <a href="library.html">Bibliotheque</a>
+        <a href="subscribe.html">Premium D17</a>
+        <a href="help.html">Aide</a>
+        <a href="profile.html">Profil</a>
+      </nav>
+      <div class="account-actions" id="accountActions"></div>
+    </header>
+
+    <main>
+      <section class="view active" id="homeView">
+        <div class="hero">
+          <div class="hero-content">
+            <p class="eyebrow">Baccalaureat Economie et Gestion - Tunisie</p>
+            <h1>EcoGestion Academy</h1>
+            <p class="hero-copy">
+              Resume de cours, exercices corriges, anciens bacs et corrections pour reviser
+              efficacement toute l'annee.
+            </p>
+            <div class="hero-actions">
+              <a class="btn primary" href="signup.html">Creer un compte</a>
+              <a class="btn secondary" href="library.html">Voir le contenu</a>
+            </div>
+          </div>
+          <div class="hero-panel">
+            <div class="stat">
+              <strong><span class="counter" data-target="1000" data-prefix="+">0</span></strong>
+              <span>Eleves inscrits</span>
+            </div>
+            <div class="stat">
+              <strong><span class="counter" data-target="500" data-prefix="+">0</span></strong>
+              <span>Documents</span>
+            </div>
+            <div class="stat">
+              <strong><span class="counter" data-target="83" data-suffix="%">0</span></strong>
+              <span>Taux de reussite</span>
+            </div>
+            <div class="stat">
+              <strong><span class="counter" data-target="11">0</span></strong>
+              <span>Matieres disponibles</span>
+            </div>
+          </div>
+        </div>
+
+        <section class="section">
+          <div class="section-heading">
+            <p class="eyebrow">Programme organise</p>
+            <h2>Tout ce dont un eleve de bac Eco-Gestion a besoin</h2>
+          </div>
+          <div class="feature-grid">
+            <article class="feature-card">
+              <span class="icon">01</span>
+              <h3>Resumes clairs</h3>
+              <p>Fiches courtes pour reviser l'economie, la gestion, les mathematiques et la comptabilite.</p>
+            </article>
+            <article class="feature-card">
+              <span class="icon">02</span>
+              <h3>Exercices corriges</h3>
+              <p>Entrainement par chapitre avec correction detaillee et points de methode.</p>
+            </article>
+            <article class="feature-card">
+              <span class="icon">03</span>
+              <h3>Bacs precedents</h3>
+              <p>Une bibliotheque d'anciens sujets pour apprendre le style des examens nationaux.</p>
+            </article>
+            <article class="feature-card">
+              <span class="icon">04</span>
+              <h3>Acces premium</h3>
+              <p>L'eleve envoie la capture D17, puis l'admin verifie et active l'abonnement.</p>
+            </article>
+          </div>
+        </section>
+      </section>
+
+      <section class="view auth-view" id="loginView">
+        <form class="auth-card" id="loginForm">
+          <p class="eyebrow">Connexion</p>
+          <h2>Bienvenue</h2>
+          <label>
+            Email
+            <input type="email" id="loginEmail" required placeholder="eleve@email.com" />
+          </label>
+          <label>
+            Mot de passe
+            <input type="password" id="loginPassword" required placeholder="Votre mot de passe" />
+          </label>
+          <button class="btn primary full" type="submit">Se connecter</button>
+          <a class="link-button" href="login.html">Mot de passe oublié ?</a>
+          <p class="form-note">Pas encore inscrit ? <a href="#signup" data-route="signup">Creer un compte</a></p>
+        </form>
+      </section>
+
+      <section class="view auth-view" id="signupView">
+        <form class="auth-card" id="signupForm">
+          <p class="eyebrow">Inscription gratuite</p>
+          <h2>Ouvrir un compte</h2>
+          <label>
+            Nom complet
+            <input type="text" id="signupName" required placeholder="Votre nom" />
+          </label>
+          <label>
+            Email
+            <input type="email" id="signupEmail" required placeholder="eleve@email.com" />
+          </label>
+          <label>
+            Photo de profil
+            <input type="file" id="signupPhoto" accept="image/*" />
+          </label>
+          <label>
+            Region
+            <select id="signupRegion" required>
+              <option value="">Choisir une region</option>
+              <option>Ariana</option>
+              <option>Beja</option>
+              <option>Ben Arous</option>
+              <option>Bizerte</option>
+              <option>Gabes</option>
+              <option>Gafsa</option>
+              <option>Jendouba</option>
+              <option>Kairouan</option>
+              <option>Kasserine</option>
+              <option>Kebili</option>
+              <option>Le Kef</option>
+              <option>Mahdia</option>
+              <option>La Manouba</option>
+              <option>Medenine</option>
+              <option>Monastir</option>
+              <option>Nabeul</option>
+              <option>Sfax</option>
+              <option>Sidi Bouzid</option>
+              <option>Siliana</option>
+              <option>Sousse</option>
+              <option>Tataouine</option>
+              <option>Tozeur</option>
+              <option>Tunis</option>
+              <option>Zaghouan</option>
+            </select>
+          </label>
+          <label>
+            Genre
+            <select id="signupGender" required>
+              <option value="">Choisir</option>
+              <option value="Homme">Homme</option>
+              <option value="Femme">Femme</option>
+            </select>
+          </label>
+          <label>
+            Mot de passe
+            <input type="password" id="signupPassword" required minlength="6" placeholder="Minimum 6 caracteres" />
+          </label>
+          <button class="btn primary full" type="submit">Creer mon compte</button>
+          <p class="form-note">Deja inscrit ? <a href="#login" data-route="login">Se connecter</a></p>
+        </form>
+      </section>
+
+      <section class="view" id="libraryView">
+        <div class="page-title">
+          <p class="eyebrow">Espace eleve</p>
+          <h2>Bibliotheque de revision</h2>
+          <p id="libraryStatus"></p>
+        </div>
+        <div class="content-layout">
+          <aside class="filters">
+            <button class="filter active" data-filter="all">Tout</button>
+            <button class="filter" data-filter="resume">Resumes</button>
+            <button class="filter" data-filter="exercice">Exercices</button>
+            <button class="filter" data-filter="bac">Bacs precedents</button>
+          </aside>
+          <section class="resource-grid" id="resourceGrid"></section>
+        </div>
+      </section>
+
+      <section class="view" id="subscribeView">
+        <div class="page-title">
+          <p class="eyebrow">Abonnement premium</p>
+          <h2>Payer par D17 puis envoyer la preuve</h2>
+          <p>
+            Envoyez le montant de l'abonnement sur le numero D17 de l'academie, puis ajoutez la capture d'ecran.
+            L'acces sera active apres verification.
+          </p>
+        </div>
+        <div class="subscribe-layout">
+          <section class="payment-box">
+            <h3>Coordonnees D17</h3>
+            <div class="payment-number" id="d17Number">+216 00 000 000</div>
+            <p class="muted">Remplace ce numero dans <code>script.js</code> par ton vrai numero D17.</p>
+            <ul class="steps">
+              <li>1. Creer un compte ou se connecter.</li>
+              <li>2. Envoyer le paiement avec D17.</li>
+              <li>3. Joindre la capture de confirmation.</li>
+              <li>4. Attendre la validation admin.</li>
+            </ul>
+          </section>
+          <form class="proof-form" id="proofForm">
+            <h3>Envoyer la capture</h3>
+            <label>
+              Message
+              <textarea id="proofMessage" rows="5" placeholder="Exemple: J'ai envoye 20 DT avec D17 aujourd'hui."></textarea>
+            </label>
+            <label>
+              Capture d'ecran
+              <input type="file" id="proofFile" accept="image/*" required />
+            </label>
+            <button class="btn primary full" type="submit">Envoyer ma demande</button>
+            <p id="proofStatus" class="form-note"></p>
+          </form>
+        </div>
+      </section>
+
+      <section class="view" id="adminView">
+        <div class="page-title">
+          <p class="eyebrow">Administration</p>
+          <h2>Validation des abonnements</h2>
+          <p>Prototype local: connecte-toi avec <strong>admin@ecogestion.tn</strong> et le mot de passe <strong>admin123</strong>.</p>
+        </div>
+        <div class="admin-grid" id="adminRequests"></div>
+      </section>
+    </main>
+
+    <div class="toast" id="toast"></div>
+    <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore-compat.js"></script>
+    <script src="firebase-config.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

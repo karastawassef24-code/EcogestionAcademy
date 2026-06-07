@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profil - EcoGestion Academy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">EG</span>
+        <span>EcoGestion Academy</span>
+      </a>
+      <nav class="nav">
+        <a href="index.html">Accueil</a>
+        <a href="library.html">Bibliotheque</a>
+        <a href="subscribe.html">Premium D17</a>
+        <a href="help.html">Aide</a>
+        <a href="profile.html">Profil</a>
+      </nav>
+      <div class="account-actions" id="accountActions"></div>
+    </header>
+
+    <main>
+      <section class="view active">
+        <div class="page-title">
+          <p class="eyebrow">Compte eleve</p>
+          <h2>Mon profil</h2>
+          <p>Consulte et modifie les informations de ton compte.</p>
+        </div>
+
+        <section class="profile-layout">
+          <div class="profile-summary" id="profileSummary"></div>
+          <form class="profile-form" id="profileForm">
+            <h3>Modifier mon profil</h3>
+            <label>
+              Nom complet
+              <input type="text" id="profileName" required />
+            </label>
+            <label>
+              Photo de profil
+              <input type="file" id="profilePhoto" accept="image/*" />
+            </label>
+            <label>
+              Region
+              <select id="profileRegion" required></select>
+            </label>
+            <label>
+              Genre
+              <select id="profileGender" required>
+                <option value="Homme">Homme</option>
+                <option value="Femme">Femme</option>
+              </select>
+            </label>
+            <button class="btn primary full" type="submit">Enregistrer</button>
+          </form>
+        </section>
+      </section>
+    </main>
+
+    <div class="toast" id="toast"></div>
+    <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore-compat.js"></script>
+    <script src="firebase-config.js"></script>
+    <script src="pages.js"></script>
+  </body>
+</html>
